@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sputed | Official Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Sputed<span class="dot">.</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#community">Community</a></li>
+          <li><a href="https://github.com/Sputed" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="badge">Open Source &amp; Web Builds</div>
+      <h1>Building browsers, physics labs, and desktop themes.</h1>
+      <p>Welcome to the official hub for <strong>Sputed</strong>. Explore Windows applications, browser-based physics simulations, custom OS UI packs, and community channels.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">Explore Projects</a>
+        <a href="https://github.com/Sputed" target="_blank" rel="noopener" class="btn btn-secondary">GitHub Profile</a>
+      </div>
+    </section>
+
+    <section id="projects" class="projects container">
+      <div class="section-header">
+        <h2>Featured Projects</h2>
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="apps">Apps &amp; Themes</button>
+          <button class="filter-btn" data-filter="web">Web &amp; Physics</button>
+        </div>
+      </div>
+
+      <div class="project-grid" id="project-grid">
+        <!-- Cards injected via script.js -->
+      </div>
+    </section>
+
+    <section id="community" class="community container">
+      <div class="section-header">
+        <h2>Community &amp; Socials</h2>
+      </div>
+      <div class="social-grid">
+        <a href="https://www.youtube.com/@Hun33R" target="_blank" rel="noopener" class="social-card youtube">
+          <div>
+            <span class="social-tag">YouTube</span>
+            <h3>@Hun33R</h3>
+            <p>Cars, memes, trends, and project showcases.</p>
+          </div>
+          <span class="arrow">&rarr;</span>
+        </a>
+
+        <a href="https://discord.gg/Kv9yhkYPnn" target="_blank" rel="noopener" class="social-card discord">
+          <div>
+            <span class="social-tag">Discord Server</span>
+            <h3>Rust'd Nerds</h3>
+            <p>Official community, updates, and support for Rust'd Browser.</p>
+          </div>
+          <span class="arrow">&rarr;</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Sputed Inc. Hosted on GitHub Pages.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Sputed" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.youtube.com/@Hun33R" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://discord.gg/Kv9yhkYPnn" target="_blank" rel="noopener">Discord</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
